@@ -1,1 +1,31 @@
+# Archivos de respaldo y autoguardado del editor de MATLAB
+*.asv
+*.m~
+*.bak
+
+# Compilados MEX (dependientes del sistema operativo)
+*.mex*
+
+# Archivos temporales y de caché de Simulink
+*.slxc
+*.slxp
+*.autosave
+slprj/
+sfprj/
+
+# Generación de código (Embedded Coder / Simulink Coder)
+*_ert_rtw/
+*_grt_rtw/
+*_sfcn_rtw/
+
+# Archivos de proyectos de MATLAB (caché local)
+.SimulinkProject/
+resources/project/
+
+# Archivos de reporte y logs temporales
+*.log
+matlab_crash_dump.*
+
+# macOS
+.DS_Store
 **/.DS_Store
